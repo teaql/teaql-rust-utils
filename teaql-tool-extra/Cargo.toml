@@ -16,10 +16,10 @@ jsonwebtoken = { version = "10.4.0", features = ["rust_crypto"] }
 dotenvy = "0.15.7"
 moka = { version = "0.12.15", features = ["sync"] }
 serde = { version = "1.0.228", features = ["derive"] }
-phonenumber = "0.3.9"
-lettre = "0.11.22"
-calamine = "0.35.0"
-rust_xlsxwriter = "0.95.0"
+phonenumber = "0.3.10"
+lettre = "0.11.24"
+calamine = "0.39.0"
+rust_xlsxwriter = "0.100.0"
 image = "0.25.10"
 tera = "1.20.1"
 serde_json = "1.0.150"
@@ -27,9 +27,9 @@ qrcode = "0.14.1"
 barcoders = { version = "2.0.0", features = ["image"] }
 axum = "0.8.9"
 notify = "8.2.0"
-tokio = { version = "1.52.3", features = ["full"] }
+tokio = { version = "1.53.3", features = ["full"] }
 tower-http = { version = "0.6.11", features = ["fs", "trace"] }
-zip = "8.6.0"
+zip = "9.8.0"
 tar = "0.4.46"
 flate2 = "1.1.9"
 scraper = "0.27.0"
