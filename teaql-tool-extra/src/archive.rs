@@ -44,7 +44,7 @@ impl ArchiveTool {
                 None => continue,
             };
             
-            if (*file.name()).ends_with('/') {
+            if file.is_dir() {
                 std::fs::create_dir_all(&outpath).map_err(|e| TeaQLToolError::ExecutionError(e.to_string()))?;
             } else {
                 if let Some(p) = outpath.parent() {

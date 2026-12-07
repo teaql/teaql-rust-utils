@@ -49,9 +49,9 @@ rust_decimal = { version = "1.42.0", optional = true }
 serde_json = { version = "1.0.150", optional = true }
 json-patch = { version = "4.2.0", optional = true }
 aho-corasick = { version = "1.1.4", optional = true }
-url = { version = "2.5.8", optional = true }
+url = { version = "2.5.9", optional = true }
 
 # Type dependencies for extra tool facades
 serde = { version = "1.0.228", features = ["derive"], optional = true }
 sled = { version = "0.34.7", optional = true }
-phonenumber = { version = "0.3.9", optional = true }
+phonenumber = { version = "0.3.10", optional = true }
